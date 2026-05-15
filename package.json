@@ -6,7 +6,8 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "npm run build && wrangler dev",
+    "deploy": "npm run build && wrangler deploy"
   },
   "dependencies": {
     "@amap/amap-jsapi-loader": "^1.0.1",
@@ -14,8 +15,10 @@
     "vue": "^3.5.34"
   },
   "devDependencies": {
+    "@cloudflare/vite-plugin": "^1.37.0",
     "@vitejs/plugin-vue": "^6.0.6",
     "sharp": "^0.34.5",
-    "vite": "^8.0.12"
+    "vite": "^8.0.12",
+    "wrangler": "^4.91.0"
   }
 }
